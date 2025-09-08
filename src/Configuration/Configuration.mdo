@@ -15,6 +15,11 @@
   <defaultRunMode>ManagedApplication</defaultRunMode>
   <usePurposes>PersonalComputer</usePurposes>
   <scriptVariant>Russian</scriptVariant>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
   <usedMobileApplicationFunctionalities>
     <functionality>
       <use>true</use>
@@ -38,4 +43,14 @@
     </synonym>
     <languageCode>ru</languageCode>
   </languages>
+  <subsystems>Subsystem.ДокументыВнутренние</subsystems>
+  <subsystems>Subsystem.НСИИАдминистрирование</subsystems>
+  <catalogs>Catalog.ВопросыДляАнкеты</catalogs>
+  <catalogs>Catalog.Контрагенты</catalogs>
+  <catalogs>Catalog.Номенклатура</catalogs>
+  <catalogs>Catalog.ФизЛица</catalogs>
+  <documents>Document.ИмпортИзExcel</documents>
+  <documents>Document.КарточкаПоставщика</documents>
+  <documents>Document.РекламационныйАкт</documents>
+  <enums>Enum.КатегорииПоставщиков</enums>
 </mdclass:Configuration>

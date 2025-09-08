@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7957612b-e7e3-49d8-ab7a-1f3642d81422">
+  <producedTypes>
+    <refType typeId="0c31e2ad-8e8c-4f45-8351-d6047dfcc528" valueTypeId="4e4d0bcd-ba00-465d-a0ea-07088cf6e225"/>
+    <listType typeId="c6c1e21d-b078-429f-af7c-43a335b1bdb8" valueTypeId="63853b8a-ef3a-43b1-be77-a673543fc8cd"/>
+    <managerType typeId="1bf04186-5523-4d52-a567-523d76fee41f" valueTypeId="752faa14-899e-4a15-ba63-69fe3e5ccc92"/>
+  </producedTypes>
+  <name>КатегорииПоставщиков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Категории поставщиков</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="21b2372d-d5c5-4007-bc01-2740ac30ca32">
+    <name>КатегорияА</name>
+    <synonym>
+      <key>ru</key>
+      <value>Категория &quot;А&quot;</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="e6d9f27e-e52b-48b8-bd83-88b6fa70afad">
+    <name>КатегорияВ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Категория &quot;В&quot;</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fa097e01-72cb-4019-8291-7767fdbaf9f9">
+    <name>КатегорияС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Категория &quot;С&quot;</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

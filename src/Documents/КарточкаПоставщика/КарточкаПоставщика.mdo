@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5558cc59-8155-40a2-bfb9-29057d7e3ae2">
+  <producedTypes>
+    <objectType typeId="616c54a1-77ea-4672-b893-67d58c6bd00d" valueTypeId="4c8c81f5-0062-4bfc-9023-b5ea6f669179"/>
+    <refType typeId="86210723-f447-412b-a491-1e98678c9a5a" valueTypeId="56bc949a-87ec-442e-9adf-1e1e52c2dd5b"/>
+    <selectionType typeId="818723d8-ee4b-4343-8190-12743f3d680b" valueTypeId="494a82bd-6998-4928-983d-54dce862d4d8"/>
+    <listType typeId="93b47493-9edb-44b5-95c5-eecf4e4694c2" valueTypeId="732baee6-440b-4b8d-8e83-26a763caa1ef"/>
+    <managerType typeId="c9c299dc-734d-4e45-8de6-98ae8ae00588" valueTypeId="d8258586-0691-4bc8-b081-94c0d6e73d4c"/>
+  </producedTypes>
+  <name>КарточкаПоставщика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Карточка поставщика</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.КарточкаПоставщика.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.КарточкаПоставщика.Form.ФормаДокумента</defaultObjectForm>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="4d317751-9ddb-49be-89c4-3cfe08559d9a">
+    <name>Компания</name>
+    <synonym>
+      <key>ru</key>
+      <value>Компания</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="00545fad-5e5e-44b7-affc-61b83ed383f8">
+    <name>ИзготовительПоставляемойПродукции</name>
+    <synonym>
+      <key>ru</key>
+      <value>Изготовитель поставляемой продукции</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ab2bc6f7-f5f8-4884-b2f4-818231ce1143">
+    <name>ОбластьДеятельности</name>
+    <synonym>
+      <key>ru</key>
+      <value>Область деятельности</value>
+    </synonym>
+    <comment>(поставляемое изделие)</comment>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="344668e8-5a19-446c-975c-5fc277a56a6e">
+    <name>НаличиеСертификатовСМК</name>
+    <synonym>
+      <key>ru</key>
+      <value>Наличие сертификатов СМК</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="5e32a214-b3b0-43f7-ab1c-1bed7af1fc96">
+    <name>СколькоЛетНаРынке</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сколько лет на рынке</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="63560a7b-e608-42bb-9998-ee2dd40911f6">
+    <name>Градация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Градация</value>
+    </synonym>
+    <comment>(присвоение поставщику категории) </comment>
+    <type>
+      <types>EnumRef.КатегорииПоставщиков</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="a1834651-5eec-4134-8e44-8592239098f6">
+    <name>УставныйКапитал</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уставный капитал</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="70ca83d6-5a33-4d58-a152-d5c2c7441bda">
+    <name>КоличествоРекламационныхАктов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество рекламационных актов</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="7d3a3b03-9151-4afc-8bec-87404b06d9b1">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="484e14b3-ba7b-47e0-93d6-18b41c146ef7">
+    <producedTypes>
+      <objectType typeId="5d307758-7df1-4a13-83b3-deaa8d526197" valueTypeId="711d8c58-55a5-4ced-b378-3cac00c4aab3"/>
+      <rowType typeId="45415028-c426-485c-98af-850195e151c6" valueTypeId="546cd81f-cf90-4845-b253-fa1819ff6ed5"/>
+    </producedTypes>
+    <name>Анкета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Анкета</value>
+    </synonym>
+    <attributes uuid="d0bacde5-1f05-499c-9c95-58877be39ec8">
+      <name>Наименование</name>
+      <synonym>
+        <key>ru</key>
+        <value>Наименование</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>150</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceFoldersAndItems>FoldersAndItems</choiceFoldersAndItems>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="aee3bb9e-dab0-418e-9c50-a87326fbac4a">
+      <name>СтоимостьВопроса</name>
+      <synonym>
+        <key>ru</key>
+        <value>Стоимость вопроса</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="d7d5025f-76fa-4f27-ac10-5d5542eff641">
+      <name>ВыбранныйВариант</name>
+      <synonym>
+        <key>ru</key>
+        <value>Выбранный вариант</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Document>
